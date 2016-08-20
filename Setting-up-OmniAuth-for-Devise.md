@@ -17,11 +17,11 @@
 
 ### OAuth authentication scenarios（3 patterns)
 
-**New user**:
+- **New user**:
 Create a new account for that user.
-**Logged-in user**:
+- **Logged-in user**:
 Store that social info so that the user can log in with that social provider.
-**Not logged in but previously registered with a social provider**:
+- **Not logged in but previously registered with a social provider**:
 Log the user.
 
 
