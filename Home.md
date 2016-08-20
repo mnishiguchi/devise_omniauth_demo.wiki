@@ -1,10 +1,6 @@
-Welcome to the omniauth_login_demo wiki!
+# Some useful techniques
 
----
-
-## Some useful techniques
-
-#### Load seed file in test
+## Load seed file in test
 
 ```rb
 load "#{Rails.root}/db/seeds.rb"
