@@ -1,1 +1,10 @@
-Troubleshooting records come here.
+## OmniAuth Google 
+- [docs](https://github.com/zquestz/omniauth-google-oauth2)
+
+### Google API Setup
+- Go to [https://console.developers.google.com](https://console.developers.google.com)
+- Select your project.
+- Click 'Enable and manage APIs'.
+- IMPORTANT: Make sure **Contacts API** and **Google+ API** are **enabled**.
+- Go to Credentials, then select the "OAuth consent screen" tab on top, and provide an 'EMAIL ADDRESS' and a 'PRODUCT NAME'
+- IMPORTANT: **Wait 10 minutes** for changes to take effect.
