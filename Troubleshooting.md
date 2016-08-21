@@ -7,4 +7,4 @@
 - Click 'Enable and manage APIs'.
 - IMPORTANT: Make sure **Contacts API** and **Google+ API** are **enabled**.
 - Go to Credentials, then select the "OAuth consent screen" tab on top, and provide an 'EMAIL ADDRESS' and a 'PRODUCT NAME'
-- IMPORTANT: **Wait 10 minutes** for changes to take effect. Do not panic if you get `“Error: redirect_uri_mismatch” with google_oauth2`
+- IMPORTANT: **Wait 10 minutes** for changes to take effect. Do not panic if you get the `redirect_uri_mismatch` error.
