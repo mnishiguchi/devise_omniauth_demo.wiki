@@ -1,0 +1,1 @@
+- [http://guides.rubyonrails.org/testing.html](http://guides.rubyonrails.org/testing.html)
