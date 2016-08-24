@@ -23,7 +23,9 @@
 ```
   < Click on Signs in with Twitter button on the home page >
         |
-  [ Email form opens ]
+  < OAuth result contains email? >  
+        | No                  | Yes
+  [ Email form opens ]     [ Sign in user ]
         |
   < Type an email and click on the submit button >
         |
