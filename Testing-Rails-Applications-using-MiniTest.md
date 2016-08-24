@@ -1,10 +1,51 @@
-- [http://guides.rubyonrails.org/testing.html](http://guides.rubyonrails.org/testing.html)
-- [http://docs.seattlerb.org/minitest/](http://docs.seattlerb.org/minitest/)
+## Things to consider 
+- What testing frameworks we want to use?
+  + Minitest
+  + RSpec
+  + etc
+- What assertion styles we want to use?
+  + Minitest: `assert`(default), `must` etc
+  + RSpec: `expect`
 
-## Spec-style MiniTest
+---
 
-- `minitest-rails` [docs](https://github.com/blowmage/minitest-rails)
+## Quick comparison
 
+```
+                    Minitest            RSpec
+-------------------------------------------------------
+docs                fewer               more
+functionalities     fewer               more
+number of lines     1500                10000             x10 difference
+assertion syntax    assert()            expect()
+speed               a little faster     a little slower   (Arguably no much different)
+rails               default             third party
+popularity          less but growing?   more
+hack                pure Ruby           metaprogramming
+```
+
+- [testing-3-ways-rspec-minitest-test-unit [video]](https://rubyoffrails.com/videos/12-testing-3-ways-rspec-minitest-test-unit)
+  + This is a great video to see three testing frameworks in action.
+
+### Opinions out there
+- [My experience with Minitest and RSpec](https://tenderlovemaking.com/2015/01/23/my-experience-with-minitest-and-rspec.html) by @tenderlove
+
+> A professional developer should be able to work in either one of these because they essentially do the same thing: test your code.
+
+### Discussions
+- It can be stressful to find "stylistically-correct english like" matchers for testing.
+  + Solution: Sticking to variants of `assert` with pure Ruby code by default.
+- It is good to be able to split testing code into logical blocks, which enhances readability and ease in identifying what causes errors.
+  + Solution: Using spec-style `describe` blocks.
+
+### Our decisions
+- Let's use Minitest with 'describe' blocks and use 'assert()' by default.
+
+---
+
+## Set up spec-style MiniTest in Rails
+
+- Use `minitest-rails` gem [docs](https://github.com/blowmage/minitest-rails)
 
 `test_helper.rb`
 
@@ -16,10 +57,16 @@ require 'minitest/rails'
 
 ```rb
 # Let the generator generates spec style code.
+# https://github.com/blowmage/minitest-rails
 config.generators do |g|
-  g.test_framework :minitest, spec: true
+  g.test_framework :minitest, spec: false, fixture: false
 end
 ```
 
-## References 
+---
+
+## Documentations / resources
+- [http://guides.rubyonrails.org/testing.html](http://guides.rubyonrails.org/testing.html)
+- [http://docs.seattlerb.org/minitest/](http://docs.seattlerb.org/minitest/)
+- [minitest cookbook](http://chriskottom.com/minitestcookbook/) - **$39**
 - [Minitest でテスト、Rails のテスト (その1)](http://qiita.com/5t111111/items/5bb86896f85ac9cfc43f)
