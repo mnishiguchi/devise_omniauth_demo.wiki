@@ -2,19 +2,10 @@
 
 ---
 
-## I want to make something like this:
-- ![](https://github.com/mnishiguchi/omniauth_login_demo/blob/master/medium_login_ui_images/01_sign_in_buttons.png?raw=true)
-- ![](https://github.com/mnishiguchi/omniauth_login_demo/blob/master/medium_login_ui_images/02_sign_in_with_email.png?raw=true)
-- ![](https://github.com/mnishiguchi/omniauth_login_demo/blob/master/medium_login_ui_images/03_email_sent.png?raw=true)
-- ![](https://github.com/mnishiguchi/omniauth_login_demo/blob/master/medium_login_ui_images/05_finish_creating_account.png?raw=true)
-- ![](https://github.com/mnishiguchi/omniauth_login_demo/blob/master/medium_login_ui_images/06_settings.png?raw=true)
-
----
-
 ## User stories
 
+### A new user signs in with email.
 ```
-# A new user signs in with email.
   < Click on Signs in with email button on the home page >
         |
   [ Email form opens ]
@@ -28,8 +19,8 @@
   [ Sign in user ]
 ```
 
+### A user who signed in with email previously signs in with Twitter.
 ```
-# A user who signed in with email previously signs in with Twitter.
   < Click on Signs in with Twitter button on the home page >
         |
   [ Email form opens ]
@@ -43,8 +34,8 @@
   [ Sign in user ]
 ```
 
+### A new user signs in with Twitter.
 ```
-# A new user signs in with Twitter.
   < Click on Signs in with Twitter button on the home page >
         |
   [ Email form opens ]
@@ -58,8 +49,8 @@
   [ Sign in user ]
 ```
 
+### A user who signed in with Twitter previously signs in with Facebook.
 ```
-# A user who signed in with Twitter previously signs in with Facebook.
   < Click on Signs in with Facebook button on the home page >
         |
   [ Email form opens ]
@@ -73,12 +64,21 @@
   [ Sign in user ]
 ```
 
+### A user who signed in with Twitter previously signs in with Twitter again.
 ```
-# A user who signed in with Twitter previously signs in with Twitter again.
   < Click on Signs in with Twitter button on the home page >
         |
   [ Sign in user ]
 ```
+
+---
+
+## Inspiration
+![](https://github.com/mnishiguchi/omniauth_login_demo/blob/master/medium_login_ui_images/01_sign_in_buttons.png?raw=true)
+![](https://github.com/mnishiguchi/omniauth_login_demo/blob/master/medium_login_ui_images/02_sign_in_with_email.png?raw=true)
+![](https://github.com/mnishiguchi/omniauth_login_demo/blob/master/medium_login_ui_images/03_email_sent.png?raw=true)
+![](https://github.com/mnishiguchi/omniauth_login_demo/blob/master/medium_login_ui_images/05_finish_creating_account.png?raw=true)
+![](https://github.com/mnishiguchi/omniauth_login_demo/blob/master/medium_login_ui_images/06_settings.png?raw=true)
 
 ---
 
