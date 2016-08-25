@@ -65,8 +65,9 @@ config.generators do |g|
 end
 ```
 
+### Example setups
 - [https://mattbrictson.com/minitest-and-rails](https://mattbrictson.com/minitest-and-rails)
-  + a nice example of testing setup
+- [http://www.rubytutorial.io/how-to-test-an-autocomplete-with-rails/](http://www.rubytutorial.io/how-to-test-an-autocomplete-with-rails/)
 
 ---
 
