@@ -12,3 +12,6 @@
 ### deadlock detected with capybara-webkit
 - [http://stackoverflow.com/questions/21922046/deadlock-detected-with-capybara-webkit](http://stackoverflow.com/questions/21922046/deadlock-detected-with-capybara-webkit)
 - user database-cleaner
+
+### PG::ConnectionBad: could not connect to server: No such file or directory
+- Check if Postgres is running. If not, start it.
