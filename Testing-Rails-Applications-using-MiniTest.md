@@ -32,6 +32,8 @@ hack                pure Ruby           metaprogramming
 
 > A professional developer should be able to work in either one of these because they essentially do the same thing: test your code.
 
+- [7 REASONS I'M STICKING WITH MINITEST AND FIXTURES IN RAILS](http://brandonhilkert.com/blog/7-reasons-why-im-sticking-with-minitest-and-fixtures-in-rails/)
+
 ### Discussions
 - It can be stressful to find "stylistically-correct english like" matchers for testing.
   + Solution: Sticking to variants of `assert` with pure Ruby code by default.
@@ -62,6 +64,9 @@ config.generators do |g|
   g.test_framework :minitest, spec: false, fixture: false
 end
 ```
+
+- [https://mattbrictson.com/minitest-and-rails](https://mattbrictson.com/minitest-and-rails)
+  + a nice example of testing setup
 
 ---
 
