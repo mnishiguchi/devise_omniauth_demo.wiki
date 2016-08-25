@@ -73,6 +73,13 @@
   [ Sign in user ]
 ```
 
+### The currently user who signed in with Twitter connects to Facebook.
+```
+  < Click on Connect to Facebook button on the dashboard page >
+        |
+  [ Associate that Facebook info with the current user ]
+```
+
 ---
 
 ## Inspiration
