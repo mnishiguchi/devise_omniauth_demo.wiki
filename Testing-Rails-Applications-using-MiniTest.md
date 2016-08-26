@@ -69,6 +69,33 @@ end
 - [https://mattbrictson.com/minitest-and-rails](https://mattbrictson.com/minitest-and-rails)
 - [http://www.rubytutorial.io/how-to-test-an-autocomplete-with-rails/](http://www.rubytutorial.io/how-to-test-an-autocomplete-with-rails/)
 
+### Minitest + Capybara + Poltergeist integration
+
+`test/test_helper.rb`
+
+```rb
+require 'minitest/rails/capybara'
+require 'capybara-screenshot/minitest'
+require "capybara/poltergeist"
+Capybara.javascript_driver = :poltergeist
+```
+
+`test/features/*_test.rb`
+
+```rb
+require "test_helper"
+
+feature "layout" do
+
+  scenario do
+    Capybara.current_driver = Capybara.javascript_driver
+
+    # test here
+
+  end
+end
+```
+
 ---
 
 ## Documentations / resources
