@@ -4,12 +4,16 @@
   + RSpec
   + etc
 - What assertion styles we want to use?
-  + Minitest: `assert`(default), `must` etc
+  + Minitest: `assert`(default), `must`, `should`, etc
   + RSpec: `expect`
+- What types of test data we want to use?
+  + fixture
+  + factory
+  + etc
 
 ---
 
-## Quick comparison
+## Quick comparison of Minitest v RSpec
 
 ```
                     Minitest            RSpec
@@ -46,7 +50,30 @@ hack                pure Ruby           metaprogramming
 
 ---
 
-## Setup spec-style MiniTest in Rails
+## Quick comparison of fixture v factory
+
+### Fixture
+- advantages
+  +
+- disadvantages
+  + In the test, it is not clear where a piece of data came from and how it is set up.
+  + A piece of data was defined in some code, somewhere else.
+  + Maintaining fixtures of more complex records can be tedious.
+  + Whenever a column would be added or changed in the schema, all fixtures needed to be changed by hand.
+
+### Factory
+- advantages
+  + Maintains simple definitions in a single place.
+  + Manages all data related to the current test in the test itself when you need to. 
+
+- disadvantages
+  + In a large system, calling one factory may silently create many associated records, which accumulates to make the whole test suite slow (more on that later). As a guideline, always try to create the smallest amount of data needed to make the test work.
+
+- [Rails Testing Antipatterns: Fixtures and Factories](https://semaphoreci.com/blog/2014/01/14/rails-testing-antipatterns-fixtures-and-factories.html)
+
+---
+
+## Setup MiniTest in Rails
 
 - Use `minitest-rails` gem [[docs](https://github.com/blowmage/minitest-rails)]
 
@@ -63,7 +90,7 @@ require 'minitest/rails'
 ```rb
 # https://github.com/blowmage/minitest-rails
 config.generators do |g|
-  g.test_framework :minitest, spec: true, fixture: true
+  g.test_framework :minitest, spec: true, fixture: false
 end
 ```
 
