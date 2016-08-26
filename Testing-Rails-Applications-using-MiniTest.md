@@ -65,7 +65,17 @@ config.generators do |g|
 end
 ```
 
+### Generate a feature test (minitest spec-style)
+
+```bash
+$ rails g minitest:feature hello --spec
+Running via Spring preloader in process 95953
+      create  test/features/hello_test.rb
+```
+
 ### Setup Minitest + Capybara + Poltergeist integration
+
+- For testing JavaScript
 
 `test/test_helper.rb`
 
