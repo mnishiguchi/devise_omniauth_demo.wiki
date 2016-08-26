@@ -41,8 +41,8 @@ hack                pure Ruby           metaprogramming
   + Solution: Using spec-style `describe` blocks.
 
 ### Our decisions
-- Let's use Minitest with 'describe' blocks.
-- Let's use 'assert()' and its variants by default.
+- Let's use Minitest with `describe do ... end` blocks.
+- Let's use `assert()` and its variants by default.
 
 ---
 
