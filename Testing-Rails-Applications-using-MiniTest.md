@@ -48,7 +48,7 @@ hack                pure Ruby           metaprogramming
 
 ## Setup spec-style MiniTest in Rails
 
-- Use `minitest-rails` gem [[docs]](https://github.com/blowmage/minitest-rails)
+- Use `minitest-rails` gem [[docs](https://github.com/blowmage/minitest-rails)]
 
 `test_helper.rb`
 
@@ -106,16 +106,16 @@ Running via Spring preloader in process 98114
 
 ### Open snapshot on the browser
 
-#### A: `launchy` gem [[docs]](https://github.com/copiousfreetime/launchy)
+#### A: `launchy` gem [[docs](https://github.com/copiousfreetime/launchy)]
 - It will open the browser and display a snapshot at your desired location in a test.
 - Add `save_and_open_page` in your test code.
 
-#### B: `capybara-screenshot` gem [[docs]](https://github.com/mattheworiordan/capybara-screenshot)
+#### B: `capybara-screenshot` gem [[docs](https://github.com/mattheworiordan/capybara-screenshot)]
 - When a test fails, it will save a screenshot as a file.
 - The file URI will be displayed in the terminal.
 
 ### Monitor test coverage
-- Use simplecov gem [[docs]](https://github.com/colszowka/simplecov)
+- Use simplecov gem [[docs](https://github.com/colszowka/simplecov)]
 - Open `coverage/index.html`
 
 ---
