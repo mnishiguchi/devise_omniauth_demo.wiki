@@ -45,7 +45,7 @@ hack                pure Ruby           metaprogramming
 
 ---
 
-## Set up spec-style MiniTest in Rails
+## Setup spec-style MiniTest in Rails
 
 - Use `minitest-rails` gem [docs](https://github.com/blowmage/minitest-rails)
 
@@ -65,11 +65,7 @@ config.generators do |g|
 end
 ```
 
-### Example setups
-- [https://mattbrictson.com/minitest-and-rails](https://mattbrictson.com/minitest-and-rails)
-- [http://www.rubytutorial.io/how-to-test-an-autocomplete-with-rails/](http://www.rubytutorial.io/how-to-test-an-autocomplete-with-rails/)
-
-### Minitest + Capybara + Poltergeist integration
+### Setup Minitest + Capybara + Poltergeist integration
 
 `test/test_helper.rb`
 
@@ -96,6 +92,16 @@ feature "layout" do
 end
 ```
 
+### Open snapshot on the browser
+
+#### A: `launchy` gem
+- It will open the browser and display a snapshot at your desired location in a test.
+- Add `save_and_open_page` in your test code.
+
+#### B: `capybara-screenshot` gem
+- When a test fails, it will save a screenshot as a file.
+- The file URI will be displayed in the terminal.
+
 ---
 
 ## Documentations / resources
@@ -103,3 +109,7 @@ end
 - [http://docs.seattlerb.org/minitest/](http://docs.seattlerb.org/minitest/)
 - [minitest cookbook](http://chriskottom.com/minitestcookbook/) - **$39**
 - [Minitest でテスト、Rails のテスト (その1)](http://qiita.com/5t111111/items/5bb86896f85ac9cfc43f)
+
+### Example setups
+- [https://mattbrictson.com/minitest-and-rails](https://mattbrictson.com/minitest-and-rails)
+- [http://www.rubytutorial.io/how-to-test-an-autocomplete-with-rails/](http://www.rubytutorial.io/how-to-test-an-autocomplete-with-rails/)
