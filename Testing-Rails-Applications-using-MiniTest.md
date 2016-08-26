@@ -34,20 +34,22 @@ hack                pure Ruby           metaprogramming
 
 - [7 REASONS I'M STICKING WITH MINITEST AND FIXTURES IN RAILS](http://brandonhilkert.com/blog/7-reasons-why-im-sticking-with-minitest-and-fixtures-in-rails/)
 
-### Discussions
+### Our discussions
 - It can be stressful to find "stylistically-correct english like" matchers for testing.
   + Solution: Sticking to variants of `assert` with pure Ruby code by default.
 - It is good to be able to split testing code into logical blocks, which enhances readability and ease in identifying what causes errors.
   + Solution: Using spec-style `describe` blocks.
 
 ### Our decisions
-- Let's use Minitest with 'describe' blocks and use 'assert()' by default.
+- Let's use Minitest with 'describe' blocks.
+- Let's use 'assert()' and its variants by default.
 
 ---
 
 ## Setup spec-style MiniTest in Rails
 
-- Use `minitest-rails` gem [docs](https://github.com/blowmage/minitest-rails)
+- Use `minitest-rails` gem
+- [docs](https://github.com/blowmage/minitest-rails)
 
 `test_helper.rb`
 
@@ -55,22 +57,15 @@ hack                pure Ruby           metaprogramming
 require 'minitest/rails'
 ```
 
+### Setup generator
+
 `config/application.rb`
 
 ```rb
-# Let the generator generates spec style code.
 # https://github.com/blowmage/minitest-rails
 config.generators do |g|
-  g.test_framework :minitest, spec: false, fixture: false
+  g.test_framework :minitest, spec: true, fixture: true
 end
-```
-
-### Generate a feature test (minitest spec-style)
-
-```bash
-$ rails g minitest:feature hello --spec
-Running via Spring preloader in process 95953
-      create  test/features/hello_test.rb
 ```
 
 ### Setup Minitest + Capybara + Poltergeist integration
@@ -102,13 +97,21 @@ feature "layout" do
 end
 ```
 
+### Generate a feature test
+
+```bash
+$ rails g minitest:feature hello
+Running via Spring preloader in process 98114
+      create  test/features/hello_test.rb
+```
+
 ### Open snapshot on the browser
 
-#### A: `launchy` gem
+#### A: `launchy` gem [docs](https://github.com/copiousfreetime/launchy)
 - It will open the browser and display a snapshot at your desired location in a test.
 - Add `save_and_open_page` in your test code.
 
-#### B: `capybara-screenshot` gem
+#### B: `capybara-screenshot` gem [docs](https://github.com/mattheworiordan/capybara-screenshot)
 - When a test fails, it will save a screenshot as a file.
 - The file URI will be displayed in the terminal.
 
