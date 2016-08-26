@@ -115,6 +115,10 @@ Running via Spring preloader in process 98114
 - When a test fails, it will save a screenshot as a file.
 - The file URI will be displayed in the terminal.
 
+### Monitor test coverage
+- Use simplecov gem [docs](https://github.com/colszowka/simplecov)
+- Open `coverage/index.html`
+
 ---
 
 ## Documentations / resources
