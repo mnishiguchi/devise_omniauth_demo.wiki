@@ -647,7 +647,7 @@ end
 
 ---
 
-## References
+## References / Resources
 
 Devise
 
@@ -657,6 +657,9 @@ Devise
 - [How to: Use a custom email validator with Devise](https://github.com/plataformatec/devise/wiki/How-to:-Use-a-custom-email-validator-with-Devise)
 - [Allowing Unconfirmed Access](https://github.com/plataformatec/devise/wiki/How-To:-Add-:confirmable-to-Users#allowing-unconfirmed-access)
 - [Create a username field in the users table](https://github.com/plataformatec/devise/wiki/How-To:-Allow-users-to-sign-in-using-their-username-or-email-address#create-a-username-field-in-the-users-table)
+- [Devise Authentication in Depth](https://www.sitepoint.com/devise-authentication-in-depth/) by Ilya Bodrov-Krukowski
+  + Sending E-Mail and DelayedJob
+  + Measure password strength and reject weak passwords
 
 OmniAuth
 
