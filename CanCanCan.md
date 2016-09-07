@@ -1,0 +1,2 @@
+- [https://github.com/CanCanCommunity/cancancan](https://github.com/CanCanCommunity/cancancan)
+- [Managing Devise's current_user, current_admin and current_troll with CanCan](http://mikepackdev.com/blog_posts/12-managing-devise-s-current-user-current-admin-and-current-troll-with-cancan) by Mike Pack
