@@ -61,4 +61,7 @@ class PropertiesController < ApplicationController
 end
 ```
 
+## Resources
+
+- [ActiveModel::Modelで簡単に検索機能追加](http://qiita.com/mnishiguchi/items/4681bb16f440d6032eaf)
 
